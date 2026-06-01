@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Proyecto</string>
+    <string name="buscar_raza_ej_pug">Buscar raza (ej. pug)</string>
+    <string name="cambio_de_imagen">Cambio de imagen</string>
+</resources>

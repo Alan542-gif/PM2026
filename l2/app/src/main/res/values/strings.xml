@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">l2</string>
+    <string name="cambiar_mensaje">Cambiar mensaje</string>
+    <string name="ejecutar">Ejecutar</string>
+</resources>

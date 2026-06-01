@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group
+        android:id="@+id/group1"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/subititulo_uno"
+            android:title="@string/layouts_y_material_design">
+            <menu>
+                <item
+                    android:id="@+id/linear_layout"
+                    android:icon="@drawable/outline_desktop_mac_24"
+                    android:title="@string/linear_layout" />
+            </menu>
+        </item>
+    </group>
+</menu>

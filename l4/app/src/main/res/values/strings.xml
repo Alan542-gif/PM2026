@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Laboratorio_4</string>
+
+    <string-array name="lenguajes">
+        <item>Java</item>
+        <item>Kotlin</item>
+        <item>C</item>
+        <item>C++</item>
+        <item>Ruby</item>
+        <item>Java</item>
+    </string-array>
+
+</resources>

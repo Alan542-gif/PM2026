@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "488079674963",
+    "project_id": "dragonballcompose-98d5f",
+    "storage_bucket": "dragonballcompose-98d5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488079674963:android:5d2e73c56b867fdd9540a6",
+        "android_client_info": {
+          "package_name": "mx.unam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwGV1Epvc1OoUfo2EMHLfUdmw93sl5Jj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488079674963:android:b5ad594f968eef949540a6",
+        "android_client_info": {
+          "package_name": "mx.unam.dragonball"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwGV1Epvc1OoUfo2EMHLfUdmw93sl5Jj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">laboratorio_8</string>
+
+    <string name="dispositivos_moviles">Dispositivos Moviles</string>
+    <string name="constraint_layout">Constraint Layout</string>
+    <string name="titulo_barra">Programación Moviles</string>
+    <string name="logo_unam">Logo UNAM</string>
+    <string name="abrir">Abrir</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="layouts_y_material_design">layouts_y_material_design</string>
+    <string name="linear_layout">linear_layout</string>
+    <string name="nombre">Alan Ayala Trujano\n</string>
+    <string name="promedio">8.93</string>
+    <string name="correo">alanayala423@aragon.unam.mx\n</string>
+    <string name="cancelar">"cancelar "</string>
+    <string name="ejecutar">ejecutar\n</string>
+
+
+</resources>

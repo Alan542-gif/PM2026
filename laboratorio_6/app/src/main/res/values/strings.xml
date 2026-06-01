@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">laboratorio_6</string>
+    <string name="libreria" />
+    <string name="data_analysis" />
+    <string name="python_for_data_analysis" />
+    <string name="Idioma_ingles" />
+    <string name="ebook" />
+    <string name="Fisico_250_00">\n</string>
+    <string name="texto_libro">texto o parte del libro ejemplos y demas </string>
+    <string name="Edicion" />
+    <string name="genero_educacion" />
+    <string name="edicion" />
+    <string name="ediciondos" />
+    <string name="ediciontres" />
+    <string name="categoria" />
+    <string name="editorial" />
+    <string name="relacionados" />
+</resources>
